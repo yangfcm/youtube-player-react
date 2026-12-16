@@ -21,6 +21,8 @@ export function VideoPlayer({ videoId }: { videoId: string }) {
       <iframe
         src={videoSrc}
         title="video player"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen"
+        allowFullScreen
         style={{
           width: "100%",
           height: "100%",
